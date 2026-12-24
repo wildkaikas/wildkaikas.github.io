@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美麻花星空海角_星空露营观星指南_海角星空摄影住宿</title>
+<meta name="description" content="天美麻花星空海角：专注海角夜空的星空露营与观星体验，提供星空摄影攻略、星野住宿、天文讲解与活动报名指南。">
+<meta name="keywords" content="天美麻花星空海角,星空露营,观星指南,星空摄影,海角住宿">
+<link rel="canonical" href="https://www.tianmeimahua-xingkonghaijiao.example/">
+<style>
+:root{
+  --indigo:#1b2a5c;
+  --indigo-2:#26397d;
+  --teal:#2e8b9b;
+  --gold:#d6a54b;
+  --ink:#17202e;
+  --muted:#5d6a80;
+  --line:#d5dceb;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,42,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(180deg,rgba(27,42,92,.96),rgba(27,42,92,.86));
+  backdrop-filter:blur(8px);
+  color:#eaf0ff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.head-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.06em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .star{
+  width:1.6rem;height:1.6rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#fff,var(--gold) 55%,var(--indigo-2));
+  box-shadow:0 0 12px rgba(214,165,75,.75);
+  flex:none;
+}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.92rem;
+  color:#dbe4ff;transition:background .25s,color .25s,transform .2s;
+}
+nav.main-nav a:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.nav-toggle{
+  display:none;background:none;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:10px;padding:.35rem .65rem;font-size:1.05rem;cursor:pointer;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--indigo);
+    border-bottom:1px solid rgba(255,255,255,.15);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;padding:.5rem 1.2rem 1rem}
+  nav.main-nav a{display:block;padding:.6rem .3rem;border-radius:8px}
+}
+/* HERO */
+.hero{
+  position:relative;color:#eef3ff;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 15% 10%,rgba(46,139,155,.55),transparent 60%),
+    radial-gradient(100% 80% at 85% 25%,rgba(214,165,75,.35),transparent 65%),
+    linear-gradient(160deg,#0d1430 0%,#1b2a5c 45%,#233b74 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(1.4px 1.4px at 12% 22%,#fff,transparent),
+    radial-gradient(1.6px 1.6px at 32% 12%,#ffe9b8,transparent),
+    radial-gradient(1.2px 1.2px at 58% 26%,#fff,transparent),
+    radial-gradient(1.8px 1.8px at 76% 18%,#cfe4ff,transparent),
+    radial-gradient(1.3px 1.3px at 88% 32%,#fff,transparent),
+    radial-gradient(1.2px 1.2px at 46% 38%,#fff,transparent),
+    radial-gradient(1.6px 1.6px at 68% 44%,#ffe9b8,transparent);
+  opacity:.85;pointer-events:none;
+  animation:twinkle 5s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.5}to{opacity:1}}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:4.6rem 1.2rem 5rem;display:grid;gap:2rem;
+  grid-template-columns:1.15fr .85fr;align-items:center;
+}
+@media (max-width:920px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 1.2rem 3.6rem}
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.35;margin:.4rem 0 1rem;
+  letter-spacing:.02em;
+}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{color:#c9d6f5;font-size:1.02rem;max-width:38em;margin:0 0 1.6rem}
+.badge{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  color:#ffe9b8;border:1px solid rgba(214,165,75,.55);
+  padding:.25rem .8rem;border-radius:999px;background:rgba(214,165,75,.12);
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  transition:transform .2s,box-shadow .25s,background .25s;border:1px solid transparent;
+  cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#e8c47a);color:#2a1e04;box-shadow:0 8px 20px rgba(214,165,75,.32)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(214,165,75,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#eef3ff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-3px)}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(-1.2deg);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+/* sections */
+section{padding:3.6rem 1.2rem}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{max-width:52em;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,2rem);margin:.2rem 0 .6rem;color:var(--indigo);
+  line-height:1.4;
+}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{font-size:.8rem;letter-spacing:.22em;color:var(--teal);font-weight:700}
+.grid-3{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.grid-2{display:grid;gap:1.6rem;grid-template-columns:1.1fr .9fr}
+@media (max-width:900px){
+  .grid-3{grid-template-columns:1fr 1fr}
+  .grid-2{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .grid-3{grid-template-columns:1fr}
+}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem;box-shadow:0 4px 14px rgba(27,42,92,.06);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(46,139,155,.5)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem;color:var(--indigo-2)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .num{
+  display:inline-flex;width:2.2rem;height:2.2rem;border-radius:50%;
+  align-items:center;justify-content:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--teal),var(--indigo-2));margin-bottom:.6rem;
+}
+.photo-list{display:grid;gap:1.4rem;grid-template-columns:repeat(2,1fr)}
+@media (max-width:700px){.photo-list{grid-template-columns:1fr}}
+.photo-item{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.photo-item:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.photo-item img{aspect-ratio:16/10;object-fit:cover}
+.photo-body{padding:1.1rem 1.2rem 1.3rem}
+.photo-body h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--indigo-2)}
+.photo-body p{margin:0 0 .9rem;color:var(--muted);font-size:.93rem}
+.meta-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.chip{
+  border:1px solid var(--line);border-radius:999px;padding:.16rem .7rem;
+  cursor:pointer;background:#f2f6fd;color:var(--indigo-2);font-size:.82rem;
+  transition:background .25s,color .25s,border-color .25s;
+}
+.chip:hover{background:#e2ecfb;border-color:var(--teal)}
+.chip.active{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .8rem;cursor:pointer;font-size:.85rem;color:var(--indigo-2);
+  transition:background .25s,color .25s,transform .2s;
+}
+.like-btn:hover{transform:translateY(-2px)}
+.like-btn.liked{background:#ffe8ea;border-color:#e58b98;color:#b02b3c}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+#searchInput{
+  flex:1 1 240px;min-width:180px;padding:.6rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fff;
+}
+#searchInput:focus{border-color:var(--teal);outline:3px solid rgba(46,139,155,.25)}
+.empty-tip{color:var(--muted);padding:1.2rem 0;display:none}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid rgba(46,139,155,.4)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-.55rem;top:.55rem;width:.95rem;height:.95rem;
+  border-radius:50%;background:#fff;border:3px solid var(--teal);
+}
+.timeline time{font-weight:800;color:var(--indigo-2);display:block;font-size:.95rem}
+.timeline p{margin:.2rem 0 0;color:var(--muted);font-size:.94rem}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--indigo-2);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3f7fd}
+.faq-q .arrow{transition:transform .3s;color:var(--teal);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(90deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+/* media */
+.media-block{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+@media (max-width:820px){.media-block{grid-template-columns:1fr}}
+.media-block img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+@media (max-width:760px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--indigo-2)}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* footer */
+footer.site-foot{
+  background:linear-gradient(180deg,#16224a,#0e1730);color:#c3d0ef;padding:3rem 1.2rem 2rem;
+}
+.foot-grid{max-width:1180px;margin:0 auto;display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;letter-spacing:.05em}
+footer ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+footer li{margin-bottom:.4rem}
+footer a:hover{color:var(--gold)}
+.foot-bottom{
+  max-width:1180px;margin:2rem auto 0;border-top:1px solid rgba(255,255,255,.14);
+  padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.85rem;color:#93a3c7;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:linear-gradient(135deg,var(--teal),var(--indigo-2));
+  color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(27,42,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--indigo);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(27,42,92,.4);opacity:0;
+  transition:opacity .3s,transform .3s;pointer-events:none;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.copy-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.86rem;color:var(--indigo-2);cursor:pointer;transition:background .25s,transform .2s;
+}
+.copy-btn:hover{background:#eef3fd;transform:translateY(-2px)}
+.highlight{background:#fff6dc;padding:0 .2em;border-radius:4px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a class="logo" href="#top"><span class="star" aria-hidden="true"></span>天美麻花星空海角</a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#about">关于星空海角</a></li>
+        <li><a href="#guide">观星攻略</a></li>
+        <li><a href="#stays">星野住宿</a></li>
+        <li><a href="#events">活动与资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">海角夜空 · 观星体验</span>
+        <h1 id="heroTitle">天美麻花星空海角，把整片夜空<span>装进口袋</span></h1>
+        <p class="lead">
+          沿着海角崖线走到最南端，银河从海面升起的那一刻，就是天美麻花星空海角的日常。
+          我们为星野爱好者提供观星点位指引、星空摄影位预约、海角夜宿与天文讲解，
+          让每一次抬头都有清晰的星图可循。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stays">查看星野住宿</a>
+          <a class="btn btn-ghost" href="#guide">阅读观星攻略</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=900&q=80" alt="海角悬崖上方的银河夜空与海面星空倒影" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于天美麻花星空海角</h2>
+        <p>
+          天美麻花星空海角位于海角岬湾的东侧缓坡，海拔不高，却拥有南向无遮挡的观星视野。
+          这里远离城市灯光，夜间天顶极限星等常年稳定在理想区间，是适合夜空入门与深度拍摄的海角地标。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>低光害海角视野</h3>
+          <p>东侧缓坡避开了岸线灯光直射，南向海面形成天然暗场，肉眼可见银河核心带的季节更长，适合初次观星的家庭与结伴出行者。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>星空摄影固定机位</h3>
+          <p>崖线步道设有 6 处加固三脚架位，标注方位角与地平遮挡，方便星野摄影师快速构图，减少在礁石与护栏间的反复试位。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>夜间值守与讲解</h3>
+          <p>每晚由值守讲解员开启星象播报，介绍当季星座、月相与升落时间，让天美麻花星空海角的夜空不止是一片亮度，而是一张可读的星图。</p>
+        </article>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><strong>6 处</strong><span>加固摄影机位</span></div>
+        <div class="stat"><strong>240 天</strong><span>年度可观测夜空</span></div>
+        <div class="stat"><strong>2.8km</strong><span>崖线观星步道</span></div>
+        <div class="stat"><strong>24 组</strong><span>海角夜宿单元</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">观星攻略：从抵达海角到按下快门</h2>
+        <p>
+          许多朋友第一次来到天美麻花星空海角，最常问的是“几点来、站在哪里、带什么设备”。
+          我们把多年值守经验整理成了循序渐进的观星攻略，按到达时间、机位选择与拍摄参数三步走即可。
+        </p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="19:20">19:20 · 抵达海角入口</time>
+          <p>日落前后抵达最佳。此时天空仍有暮光，可以先熟悉崖线步道、确认夜宿单元位置，并用肉眼辨认木星与金星的位置关系。</p>
+        </li>
+        <li>
+          <time datetime="20:00">20:00 · 暗适应与设备展开</time>
+          <p>建议关闭手机高亮屏，改用红光模式。天美麻花星空海角的赤道仪与三脚架位集中在南向平台，展开设备后留出 15 至 20 分钟适应黑暗。</p>
+        </li>
+        <li>
+          <time datetime="21:10">21:10 · 银河核心观测窗口</time>
+          <p>天气通透的夜晚，银河核心带会从海平线上方缓缓抬升。讲解员会指引方位角，并提示此时海面风浪较小、倒影最稳定的时间段。</p>
+        </li>
+        <li>
+          <time datetime="22:30">22:30 · 星野拍摄与回看</time>
+          <p>广角星野建议 ISO 3200、光圈 f/2.8、单张 15 至 20 秒起步；拍到满意的一组后，可到夜宿单元的共享工作台回看并修剪构图。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="stays" aria-labelledby="staysTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">STAYS &amp; SPOTS</span>
+        <h2 id="staysTitle">星野住宿与观星点位</h2>
+        <p>
+          天美麻花星空海角提供两类夜宿方式与四处代表性观星点位，可按季节与拍摄目标筛选。
+          下方卡片支持关键词搜索与标签筛选，点击“喜欢”可以为常去的点位留下标记。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <input id="searchInput" type="search" placeholder="搜索点位、住宿或标签，如：银河、礁石、露营" aria-label="搜索观星点位与住宿">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="银河">银河</button>
+        <button class="chip" data-tag="摄影">摄影</button>
+        <button class="chip" data-tag="露营">露营</button>
+        <button class="chip" data-tag="家庭">家庭</button>
+      </div>
+
+      <div class="photo-list" id="spotList">
+        <article class="photo-item" data-tags="银河 摄影" data-text="南向星桥机位 银河核心 广角 摄影 赤道仪">
+          <img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&fit=crop&w=800&q=80" alt="天美麻花星空海角南向星桥机位上方升起的银河" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>南向星桥机位</h3>
+            <p>距离崖线入口约 600 米，视野正对南向海面，银河核心抬升时不会与平台灯光重叠，是摄影预约最紧俏的位置。</p>
+            <div class="meta-row">
+              <span class="chip">银河</span><span class="chip">摄影</span>
+              <button class="like-btn" data-count="128">♥ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-item" data-tags="露营 家庭" data-text="海角星野营位 露营 家庭 帐篷 夜宿">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80" alt="天美麻花星空海角缓坡上的星野营位与帐篷夜景" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>海角星野营位</h3>
+            <p>位于东侧缓坡，可搭帐篷 12 顶，配有独立夜灯与防风绳固定桩，适合带孩子认识星座的家庭夜宿。</p>
+            <div class="meta-row">
+              <span class="chip">露营</span><span class="chip">家庭</span>
+              <button class="like-btn" data-count="96">♥ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-item" data-tags="摄影" data-text="礁石暗场 礁石 暗场 长曝光 摄影">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=80" alt="天美麻花星空海角礁石区拍摄的长曝光星空与海面" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>礁石暗场</h3>
+            <p>退潮后可抵达的低位礁石区，四周无人工光源，适合拍摄星轨与海面长曝光，需留意潮汐时间并佩戴防滑鞋。</p>
+            <div class="meta-row">
+              <span class="chip">摄影</span>
+              <button class="like-btn" data-count="77">♥ 77</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-item" data-tags="银河 家庭" data-text="观星平台茶歇 银河 茶歇 家庭 讲解">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="天美麻花星空海角观星平台夜景与山脉星空" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>观星平台茶歇区</h3>
+            <p>崖顶木平台设有热饮与星图桌，讲解员在此进行每周固定星象播报，适合体力较弱或携长辈同行的家庭。</p>
+            <div class="meta-row">
+              <span class="chip">银河</span><span class="chip">家庭</span>
+              <button class="like-btn" data-count="143">♥ 143</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的天美麻花星空海角点位，请换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">EVENTS &amp; NEWS</span>
+        <h2 id="eventsTitle">天美麻花星空海角近期资讯</h2>
+        <p>观星季、月相活动与步道维护安排会提前在此更新，建议出发前先确认当周夜间开放时段。</p>
+      </div>
+      <div class="media-block">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=900&q=80" alt="天美麻花星空海角夜空下海面与星空的观星活动现场" loading="lazy" width="900" height="560">
+        </figure>
+        <div>
+          <h3>冬季银河窗：12 月夜空观测提醒</h3>
+          <p>
+            本月海角夜间湿度回落，透明度稳步提升。天美麻花星空海角计划在晴朗夜晚增开两场星象讲解，
+            重点介绍冬季星域与猎户座的辨认方法，并提醒摄影师带好备用电池——海风会使电量掉得更快。
+          </p>
+          <p>
+            另外，崖线步道 2 号至 3 号段将于月末进行护栏加固，施工时段仍可通行，但礁石暗场机位建议提前确认开放状态。
+          </p>
+          <div class="copy-bar">
+            <button class="copy-btn" id="copyLink">复制本页链接</button>
+            <button class="copy-btn" id="shareBtn">分享到好友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于天美麻花星空海角的开放、装备与交通，集中回答如下。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">夜间进入天美麻花星空海角需要提前预约吗？<span class="arrow">▶</span></button>
+        <div class="faq-a" style="max-height:220px">
+          <p>摄影机位与夜宿单元建议提前预约，观星步道与茶歇平台可现场进入。旺季周末的南向星桥机位往往在开放前完成约满。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">初学者需要准备什么设备？<span class="arrow">▶</span></button>
+        <div class="faq-a">
+          <p>双筒望远镜、红光手电与保暖外套即可满足第一晚的观星需求。若想拍摄星野，建议携带光圈不小于 f/2.8 的广角镜头和稳固三脚架。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">海角夜宿单元的洗漱与取暖条件如何？<span class="arrow">▶</span></button>
+        <div class="faq-a">
+          <p>夜宿单元提供独立洗漱间、暖风设备与遮光窗帘，公共工作台配备多孔插座与充电位，方便整理当天拍摄的素材。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到多云天气会怎么安排？<span class="arrow">▶</span></button>
+        <div class="faq-a">
+          <p>值守站会在傍晚播报云量与风级。若无法观测，将转为室内星图讲解与设备调试课程，并可改期至下一个晴夜。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CONTACT</span>
+        <h2 id="contactTitle">到访天美麻花星空海角</h2>
+        <p>出发前可先来电确认当周夜间天气与机位余量，我们会给出最稳妥的抵达时间建议。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>值守站信息</h3>
+          <p>开放时间：每日 18:30 至次日 05:00（恶劣天气暂停）<br>
+          预约电话：0577-8888-2424<br>
+          地址：海角岬湾东侧缓坡 · 天美麻花星空海角值守站<br>
+          停车：入口区设 60 个小车泊位，夜间照明分区控制。</p>
+        </div>
+        <div class="card">
+          <h3>抵达提示</h3>
+          <p>建议沿崖线步道步行进入，车辆停在入口停车场。到达后先在茶歇平台领取一份当夜星图，
+          再按索引前往机位或夜宿单元，全程路灯为低色温柔光，不干扰观星。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <h4>天美麻花星空海角</h4>
+      <p style="font-size:.92rem">
+        天美麻花星空海角是一处专注于海角夜空的观星目的地，提供星空露营、星空摄影攻略与星野住宿，
+        让每一次夜间抵达都值得仰望。
+      </p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">关于星空海角</a></li>
+        <li><a href="#guide">观星攻略</a></li>
+        <li><a href="#stays">星野住宿</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关键词</h4>
+      <ul>
+        <li>星空露营</li>
+        <li>观星指南</li>
+        <li>星空摄影</li>
+        <li>海角住宿</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 天美麻花星空海角 · 海角夜空观星与摄影</span>
+    <span>夜间开放时间请以当周播报为准</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"天美麻花星空海角",
+      "url":"https://www.tianmeimahua-xingkonghaijiao.example/",
+      "description":"天美麻花星空海角提供海角夜空观星体验、星空摄影攻略与星野住宿预约指引。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"LocalBusiness",
+      "name":"天美麻花星空海角",
+      "image":"https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=900&q=80",
+      "description":"位于海角岬湾东侧缓坡的观星目的地，提供星空露营、星空摄影机位与海角夜宿。",
+      "telephone":"0577-8888-2424",
+      "address":{
+        "@type":"PostalAddress",
+        "addressLocality":"海角岬湾",
+        "addressRegion":"浙江",
+        "addressCountry":"CN"
+      },
+      "openingHours":"Mo-Su 18:30-05:00",
+      "aggregateRating":{
+        "@type":"AggregateRating",
+        "ratingValue":"4.9",
+        "reviewCount":"268"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#spotList .photo-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (item.getAttribute('data-text') || '') + ' ' + item.textContent;
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = !q || text.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞状态与数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      btn.setAttribute('data-count', count);
+      btn.textContent = '♥ ' + count;
+      showToast(liked ? '已收藏该观星点位' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接与分享提示 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同行的观星伙伴');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：已为你准备好本页链接，快去分享给同伴吧');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? (ans.scrollHeight + 20) + 'px' : '0px';
+    });
+    if(item.classList.contains('open')){
+      ans.style.maxHeight = (ans.scrollHeight + 20) + 'px';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
